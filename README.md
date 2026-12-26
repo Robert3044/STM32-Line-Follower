@@ -135,4 +135,6 @@ TIM3 每 10 ms 触发一次中断。[encoder.c](MyCode/encoder.c) 读取编码�
 
 ## 许可证
 
-项目自研代码暂未指定开源许可证。第三方组件保留各自的许可声明，详见 [STM32F1 HAL](Drivers/STM32F1xx_HAL_Driver/LICENSE.txt)、[CMSIS](Drivers/CMSIS/LICENSE.txt) 和 [STM32F1 设备支持文件](Drivers/CMSIS/Device/ST/STM32F1xx/LICENSE.txt)。
+本项目中由 Robert 原创并有权授权的代码采用 [MIT 许可证](LICENSE)。分发该代码或其实质性部分时，请保留版权声明和许可声明。
+
+STM32CubeMX 生成代码及第三方组件仍遵循各自适用的许可证和版权声明。驱动及设备支持文件的许可条款请参阅 [STM32F1 HAL](Drivers/STM32F1xx_HAL_Driver/LICENSE.txt)、[CMSIS](Drivers/CMSIS/LICENSE.txt) 和 [STM32F1 设备支持文件](Drivers/CMSIS/Device/ST/STM32F1xx/LICENSE.txt)。

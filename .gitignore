@@ -1,0 +1,50 @@
+# CMake / Ninja
+build/
+cmake-build-*/
+CMakeUserPresets.json
+compile_commands.json
+CMakeCache.txt
+CMakeFiles/
+.ninja_*
+
+# 编译、调试和烧录产物
+*.o
+*.d
+*.su
+*.elf
+*.axf
+*.map
+*.hex
+*.bin
+*.lst
+*.log
+
+# 编辑器和本机配置
+.vscode/
+.idea/
+.settings/
+.mxproject
+.clangd
+*.bak
+*.tmp
+*.swp
+Thumbs.db
+.DS_Store
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# 本地 Keil 工程的中间文件
+MDK-ARM/**/Objects/
+MDK-ARM/**/Listings/
+MDK-ARM/**/*.uvguix.*
+MDK-ARM/**/*.uvgui.*
+MDK-ARM/**/*.scvd
+MDK-ARM/**/*.dbgconf
+MDK-ARM/**/*.crf
+MDK-ARM/**/*.htm
+MDK-ARM/**/*.lnp
+MDK-ARM/**/*.dep
+MDK-ARM/**/*.iex
